@@ -3,7 +3,8 @@ import { CheckSquare } from 'lucide-react'
 
 const Navbar = () => {
     return (
-        <nav className="flex justify-between items-center bg-gradient-to-r from-violet-700 to-fuchsia-600 text-white py-4 px-6 md:px-12 shadow-lg w-full sticky top-0 z-50">
+        
+        <nav className="flex justify-between items-center bg-linear-to-r from-violet-700 to-fuchsia-600 text-white py-4 px-6 md:px-12 shadow-lg w-full sticky top-0 z-50">
             <div className="flex items-center gap-2 logo transition-transform hover:scale-105 duration-300 cursor-pointer">
                 <CheckSquare size={28} className="text-violet-200" />
                 <span className='font-extrabold text-2xl tracking-wide'>TodoJat</span>

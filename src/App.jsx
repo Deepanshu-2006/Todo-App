@@ -14,6 +14,7 @@ function App() {
     localStorage.setItem("todos", JSON.stringify(newTodos))
   }
 
+
   useEffect(() => {
     let todoString = localStorage.getItem("todos")
     if (todoString) {
@@ -96,7 +97,7 @@ function App() {
           </div>
         </div>
 
-        <div className="h-px bg-gradient-to-r from-transparent via-gray-200 to-transparent my-6"></div>
+        <div className="h-px bg-linear-to-r from-transparent via-gray-200 to-transparent my-6"></div>
 
         {/* Filters and Todos Section */}
         <div className="flex justify-between items-center mb-6">
@@ -132,7 +133,7 @@ function App() {
               <div className='flex items-start md:items-center gap-4 w-full md:w-3/4 mb-3 md:mb-0'>
                 <button
                   onClick={() => HandleCheckbox(item.id)}
-                  className="mt-1 md:mt-0 flex-shrink-0 focus:outline-none transition-transform hover:scale-110 active:scale-95"
+                  className="mt-1 md:mt-0 shrink-0 focus:outline-none transition-transform hover:scale-110 active:scale-95"
                 >
                   {item.isCompleted ? (
                     <CheckSquare size={24} className="text-green-500" />
@@ -140,7 +141,7 @@ function App() {
                     <Square size={24} className="text-gray-400 hover:text-violet-500" />
                   )}
                 </button>
-                <div className={`text-lg transition-all duration-300 break-words w-full ${item.isCompleted ? "line-through text-gray-400" : "text-gray-700 font-medium"}`}>
+                <div className={`text-lg transition-all duration-300 break-word w-full ${item.isCompleted ? "line-through text-gray-400" : "text-gray-700 font-medium"}`}>
                   {item.todo}
                 </div>
               </div>
